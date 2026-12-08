@@ -1,0 +1,21 @@
+{
+  "name": "chrome-web-store-preflight",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to catch Chrome Web Store rejections before submitting (Manifest V3 limits, PNG screenshot 1280x800 & alpha-channel check, Yellow Argon keyword-spam detector).",
+  "type": "module",
+  "bin": {
+    "cws-preflight": "./bin/cws-preflight.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/preflight.test.mjs"
+  },
+  "keywords": [
+    "chrome-extension",
+    "chrome-web-store",
+    "manifest-v3",
+    "preflight",
+    "yellow-argon",
+    "linter"
+  ],
+  "license": "MIT"
+}
